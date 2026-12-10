@@ -41,7 +41,17 @@ public class SecurityConfig {
                 .requestMatchers("/auth/**",
                         "/error",
                         "/V3/api-docs/**",
-                        "/swagger-ui.html").permitAll()
+                        "/swagger-ui.html",
+                        "/swagger-ui/**",
+                        "/actuator/health",
+                        "/actuator/health/**",
+                        "/actuator/prometheus"
+                ).permitAll()
+                .requestMatchers(
+                        "/actuator/info",
+                        "/actuator/metrics",
+                        "/actuator/metrics/**"
+                ).hasRole("ADMIN")
                 .anyRequest().authenticated())
                 .addFilterBefore(
                 jwtAuthenticationFilter, UsernamePasswordAuthenticationFilter.class
