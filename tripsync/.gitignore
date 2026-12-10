@@ -33,3 +33,15 @@ build/
 
 ### VS Code ###
 .vscode/
+
+### environment variables and secrets ###
+.env
+.env.*
+!.env.example
+
+### Generated documents and uploads ###
+target/
+upload/
+
+### logs ###
+*.logs

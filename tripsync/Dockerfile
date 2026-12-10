@@ -1,14 +1,14 @@
 FROM maven:3.9-eclipse-temurin-25 As build
 
-WORKDIR/app
+WORKDIR /app
 COPY pom.xml .
-RUN mvn -B dependecy:go-offline
+RUN mvn -B dependency:go-offline
 
 COPY src ./src
 RUN mvn clean package -DskipTests
 FROM eclipse-temurin:25-jre
 
-WORKDIR/app
+WORKDIR /app
 COPY --from=build /app/target/tripsync-*.jar app.jar
 
 EXPOSE 8080
