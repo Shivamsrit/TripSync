@@ -2,7 +2,6 @@ package com.tripsync.trip.controller;
 
 import com.tripsync.trip.dto.*;
 import com.tripsync.trip.service.TripService;
-import com.tripsync.user.service.UserService;
 import jakarta.validation.Valid;
 import lombok.RequiredArgsConstructor;
 import org.springframework.http.HttpStatus;

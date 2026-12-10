@@ -1,6 +1,5 @@
 package com.tripsync.trip.dto;
 
-import com.tripsync.trip.entity.TripMember;
 import com.tripsync.trip.entity.TripMemberRole;
 import jakarta.validation.constraints.Email;
 import jakarta.validation.constraints.NotBlank;

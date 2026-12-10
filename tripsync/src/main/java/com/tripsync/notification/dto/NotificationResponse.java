@@ -1,9 +1,6 @@
 package com.tripsync.notification.dto;
 
 import com.tripsync.notification.entity.NotificationType;
-import com.tripsync.trip.entity.Trip;
-import com.tripsync.user.entity.User;
-import jakarta.persistence.*;
 
 import java.time.LocalDateTime;
 

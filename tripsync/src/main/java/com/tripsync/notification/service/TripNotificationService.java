@@ -5,15 +5,12 @@ import com.tripsync.notification.entity.NotificationType;
 import com.tripsync.notification.entity.TripNotification;
 import com.tripsync.notification.repository.TripNotificationRepository;
 import com.tripsync.trip.entity.Trip;
-import com.tripsync.trip.repository.TripRepository;
 import com.tripsync.user.entity.User;
 import com.tripsync.user.repository.UserRepository;
 import lombok.RequiredArgsConstructor;
 import org.springframework.http.HttpStatus;
-import org.springframework.security.core.Authentication;
 import org.springframework.stereotype.Service;
 import org.springframework.transaction.annotation.Transactional;
-import org.springframework.web.bind.annotation.PathVariable;
 import org.springframework.web.server.ResponseStatusException;
 
 import java.util.List;

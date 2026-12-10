@@ -3,7 +3,6 @@ package com.tripsync.invitation.controller;
 import com.tripsync.invitation.dto.InvitationResponseDto;
 import com.tripsync.invitation.dto.InviteMemberRequest;
 import com.tripsync.invitation.service.TripInvitationService;
-import com.tripsync.trip.service.TripService;
 import jakarta.validation.Valid;
 import lombok.RequiredArgsConstructor;
 import org.springframework.http.HttpStatus;

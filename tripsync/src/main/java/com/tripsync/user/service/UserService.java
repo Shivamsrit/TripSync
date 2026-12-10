@@ -1,6 +1,9 @@
 package com.tripsync.user.service;
 
-import com.tripsync.user.dto.*;
+import com.tripsync.user.dto.ChangePasswordRequest;
+import com.tripsync.user.dto.RegisterRequest;
+import com.tripsync.user.dto.UpdateUserRequest;
+import com.tripsync.user.dto.UserResponse;
 import com.tripsync.user.entity.AccountStatus;
 import com.tripsync.user.entity.Role;
 import com.tripsync.user.entity.User;

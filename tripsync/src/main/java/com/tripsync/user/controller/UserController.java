@@ -1,6 +1,8 @@
 package com.tripsync.user.controller;
 
-import com.tripsync.user.dto.*;
+import com.tripsync.user.dto.ChangePasswordRequest;
+import com.tripsync.user.dto.RegisterRequest;
+import com.tripsync.user.dto.UserResponse;
 import com.tripsync.user.service.UserService;
 import jakarta.validation.Valid;
 import lombok.RequiredArgsConstructor;
