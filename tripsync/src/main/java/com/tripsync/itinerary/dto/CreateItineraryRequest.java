@@ -5,7 +5,7 @@ import jakarta.validation.constraints.Size;
 
 import java.time.LocalDate;
 
-public record CreateitineraryRequest(
+public record CreateItineraryRequest(
         @NotNull(message = "Itinerary date is required")
         LocalDate date,
 

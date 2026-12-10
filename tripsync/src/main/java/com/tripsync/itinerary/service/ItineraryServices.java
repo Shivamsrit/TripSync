@@ -31,7 +31,7 @@ public class ItineraryServices {
     private final TripMemberRepository tripMemberRepository;
 
 
-    public ItineraryResponse createItinerary(Long tripId, String authenticatedEmail, CreateitineraryRequest request) {
+    public ItineraryResponse createItinerary(Long tripId, String authenticatedEmail, CreateItineraryRequest request) {
         User user = getUser(authenticatedEmail);
         Trip trip = getTrip(tripId);
         requireCanEdit(trip,user);

@@ -11,6 +11,7 @@ import org.springframework.web.multipart.MultipartFile;
 import org.springframework.web.server.ResponseStatusException;
 
 import java.nio.charset.StandardCharsets;
+import java.util.List;
 
 @RestController
 @RequiredArgsConstructor
@@ -24,6 +25,10 @@ public class TripDocumentController {
                 .body(documentService.upload(tripId, file, getEmail(authentication)));
     }
 
+    @GetMapping
+    public List<DocumentResponse> list(@PathVariable Long tripId, Authentication authentication){
+        return documentService.list(tripId,getEmail(authentication));
+    }
     @GetMapping("/{documentId}/download")
     public ResponseEntity<org.springframework.core.io.Resource> download(@PathVariable Long tripId,@PathVariable Long documentId, Authentication authentication) {
         DocumentDownload download = documentService.documentDownload(tripId, documentId, getEmail(authentication));
@@ -35,6 +40,7 @@ public class TripDocumentController {
                 .body(download.resource());
     }
 
+    @DeleteMapping("/{documentId}")
     public ResponseEntity<Void> delete(@PathVariable Long tripId, @PathVariable Long documentId, Authentication authentication) {
         documentService.delete(tripId, documentId, getEmail(authentication));
         return ResponseEntity.noContent().build();

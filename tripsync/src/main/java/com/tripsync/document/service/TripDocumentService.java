@@ -28,8 +28,9 @@ public class TripDocumentService {
             "image/jpeg",
             "image/png",
             "image/webp",
+            "text/plain",
             "application/msword",
-            "application/vnd.openxmlformats-officialdocument.wordprocessingml.document"
+            "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
     );
     private final TripDocumentRepository documentRepository;
     private final TripMemberRepository tripMemberRepository;

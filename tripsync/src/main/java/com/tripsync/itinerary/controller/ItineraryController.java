@@ -18,7 +18,7 @@ public class ItineraryController {
     private final ItineraryServices itineraryServices;
 
     @PostMapping
-    public ItineraryResponse getItineraryById(@PathVariable Long tripId, @RequestBody CreateitineraryRequest request, Authentication authentication) {
+    public ItineraryResponse getItineraryById(@PathVariable Long tripId, @RequestBody CreateItineraryRequest request, Authentication authentication) {
         return itineraryServices.createItinerary(tripId, authentication.getName(),  request);
     }
 
