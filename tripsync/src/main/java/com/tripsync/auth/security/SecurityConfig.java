@@ -40,7 +40,7 @@ public class SecurityConfig {
                 .authorizeHttpRequests(auth->auth
                 .requestMatchers("/auth/**",
                         "/error",
-                        "/V3/api-docs/**",
+                        "/v3/api-docs/**",
                         "/swagger-ui.html",
                         "/swagger-ui/**",
                         "/actuator/health",
